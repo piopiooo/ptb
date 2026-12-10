@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Photobooth",
+  "description": "Interactive multi-theme photobooth studio with live camera filters, 5 strip layouts, custom captions, and instant PNG export.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
